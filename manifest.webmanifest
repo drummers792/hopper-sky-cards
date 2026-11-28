@@ -1,0 +1,15 @@
+{
+  "name": "Hopper & the Sky Cards",
+  "short_name": "Hopper",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#121022",
+  "theme_color": "#121022",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
