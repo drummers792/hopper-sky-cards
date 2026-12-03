@@ -141,7 +141,7 @@ const courses=[
   {pits:[[16,21],[35,43],[54,63],[72,81],[94,103],[114,123],[131,136]], rises:[[21,26,10],[43,47,9],[63,66,10],[81,86,9],[103,106,10],[123,127,9]],
    ledges:[[6,8,4],[17,9,3],[26,7,5],[36,9,3],[40,8,3],[49,8,4],[56,9,3],[60,8,3],[66,7,4],[73,9,4],[78,8,3],[87,7,5],[95,9,3],[100,8,3],[107,7,4],[115,9,4],[120,8,3],[127,7,3],[132,9,4]],
    prizes:[[8,8,'leaf'],[28,7,'coin'],[51,8,'leaf'],[67,7,'coin'],[89,7,'mushroom'],[109,7,'leaf']],
-   pipes:[[31,2],[69,2],[110,2]], foes:[[12,'walk'],[24,'beetle'],[39,'fly',103],[47,'fly',97],[69,'walk'],[79,'fly',96],[90,'beetle'],[108,'fly',100],[128,'walk'],[139,'beetle']]},
+   pipes:[[31,2],[69,2],[110,2]], foes:[[12,'walk'],[24,'beetle'],[39,'fly',103],[47,'fly',97],[66,'walk'],[79,'fly',96],[90,'beetle'],[108,'fly',100],[128,'walk'],[139,'beetle']]},
   {pits:[[29,33],[50,53],[75,80],[102,107]], rises:[[18,24,10],[57,66,9],[91,98,10],[111,118,10]],
    ledges:[[5,8,5],[14,7,4],[24,8,4],[30,9,3],[36,8,5],[45,7,5],[51,8,2],[61,6,4],[70,8,4],[77,9,3],[83,8,5],[95,7,4],[104,8,3],[112,7,4],[122,8,4]],
    prizes:[[8,8,'mushroom'],[16,7,'fire'],[39,8,'coin'],[62,6,'leaf'],[86,8,'fire'],[114,7,'fire'],[124,8,'coin']],
@@ -542,12 +542,12 @@ function drawEnemy(e){
   }
   if(e.kind==='fly'){
     const flap=Math.pow(Math.abs(Math.sin(t*.5)),.6);
-    blitT('moth',cx,by-1-flap*2.4,14,flip,{sy:.74+flap*.32,sx:1.1-flap*.14,rot:Math.sin(t*.11)*.18});
+    blitT('moth',cx,by-1-flap*2.4,14,!flip,{sy:.74+flap*.32,sx:1.1-flap*.14,rot:Math.sin(t*.11)*.18});
     return;
   }
   if(e.kind==='beetle'){
     const crawl=Math.sin(t*.22);
-    blitT('snail',cx,by+Math.abs(Math.sin(t*.11))*.6,13,flip,{sx:1+crawl*.12,sy:1-crawl*.08,rot:Math.sin(t*.09)*.03});
+    blitT('snail',cx,by+Math.abs(Math.sin(t*.11))*.6,13,!flip,{sx:1+crawl*.12,sy:1-crawl*.08,rot:Math.sin(t*.09)*.03});
     return;
   }
   const step=t*.42, w=Math.sin(step);
