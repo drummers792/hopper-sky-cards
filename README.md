@@ -1,4 +1,4 @@
-# Hopper & the Sky Cards
+# Hopper & the Brass Bells
 
 An original, retro-inspired platformer for iPhone, iPad, and desktop browsers.
 
